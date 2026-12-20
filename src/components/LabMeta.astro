@@ -1,0 +1,27 @@
+---
+interface Props {
+  target: string;
+  os: string;
+  difficulty: 'Easy' | 'Medium' | 'Hard';
+  status: 'In Progress' | 'Completed';
+  tools?: string[];
+}
+
+const { target, os, difficulty, status, tools = [] } = Astro.props;
+---
+
+<dl class="xbook-lab-meta" aria-label="Lab metadata">
+  <div><dt>Target</dt><dd>{target}</dd></div>
+  <div><dt>Operating system</dt><dd>{os}</dd></div>
+  <div><dt>Difficulty</dt><dd>{difficulty}</dd></div>
+  <div>
+    <dt>Status</dt>
+    <dd><span class:list={['xbook-meta-status', status === 'Completed' ? 'is-complete' : 'is-progress']}>{status}</span></dd>
+  </div>
+  {tools.length > 0 && (
+    <div class="xbook-lab-meta__tools">
+      <dt>Tools</dt>
+      <dd><ul>{tools.map((tool) => <li>{tool}</li>)}</ul></dd>
+    </div>
+  )}
+</dl>

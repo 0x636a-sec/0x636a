@@ -1,0 +1,33 @@
+---
+interface Line {
+  type: 'cmd' | 'out' | 'comment';
+  text: string;
+}
+
+interface Props {
+  title?: string;
+  lines: Line[];
+}
+
+const { title = 'christian@xbook: ~', lines } = Astro.props;
+const prompt = title.replace(/:\s*/, ':') + '$';
+---
+
+<div class="xbook-terminal" role="group" aria-label="Illustrative terminal transcript">
+  <div class="xbook-terminal__chrome" aria-hidden="true">
+    <span class="xbook-terminal__dots"><i></i><i></i><i></i></span>
+    <span>{title}</span>
+  </div>
+  <div class="xbook-terminal__body">
+    {lines.map(({ type, text }) => (
+      <div class:list={['xbook-terminal__line', `xbook-terminal__line--${type}`]}>
+        {type === 'cmd' && <span class="xbook-terminal__prompt" aria-hidden="true">{prompt} </span>}
+        <span>{text}</span>
+      </div>
+    ))}
+    <div class="xbook-terminal__line xbook-terminal__line--cmd" aria-hidden="true">
+      <span class="xbook-terminal__prompt">{prompt} </span>
+      <span class="xbook-terminal__caret"></span>
+    </div>
+  </div>
+</div>

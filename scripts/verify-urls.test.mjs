@@ -7,4 +7,4 @@ test('valid base-prefixed fragment redirect',()=>verifyRedirect(redirect('/xti4n
 test('rejects missing base path',()=>assert.throws(()=>verifyRedirect(redirect('/#infrastructure'),'/xti4n/#infrastructure',page)));
 test('rejects missing fragment',()=>assert.throws(()=>verifyRedirect(redirect('/xti4n/'),'/xti4n/#infrastructure',page)));
 test('rejects nonexistent destination fragment',()=>assert.throws(()=>verifyRedirect(redirect('/xti4n/#missing'),'/xti4n/#missing',page)));
-test('matches encoded fragment IDs',()=>assert(hasFragment('<h2 id="a&amp;b">','%23'.replace('%23','#')+'a%26b')));
+test('matches encoded fragment IDs',()=>assert(hasFragment('<h2 id="a&amp;b">','#a%26b')));

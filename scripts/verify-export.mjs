@@ -40,6 +40,8 @@ for (const html of htmlFiles) {
     if (!value || value==='#' || /^(?:data|mailto|tel|javascript):/i.test(value)) continue;
     const url=new URL(value,pageUrl);
     if (url.origin!==origin) continue;
+    // Astro emits a canonical /404/ for its standalone GitHub Pages error document.
+    if (html===path.join(out,'404.html') && url.pathname===base+'/404/' && /^<link rel="canonical"/i.test(match[0])) continue;
     urls++;
     if (!url.pathname.startsWith(base+'/')) {missing.add(url.pathname+' (missing Pages base)'); continue;}
     const file=await resolveFile(url);

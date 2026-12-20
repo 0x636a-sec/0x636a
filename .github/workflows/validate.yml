@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - "feat/**"
+      - phase-2-restructure
   pull_request:
     branches:
       - main

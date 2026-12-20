@@ -12,3 +12,7 @@ content/docs/
 public/xbook-assets/
 *.tsbuildinfo
 next-env.d.ts
+
+# Astro build outputs
+.astro/
+dist/

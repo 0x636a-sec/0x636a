@@ -1,5 +1,8 @@
 ---
 title: "Installing Postfix"
+sidebar:
+  order: 20
+  label: "Postfix"
 ---
 
 ## Configuring hostname

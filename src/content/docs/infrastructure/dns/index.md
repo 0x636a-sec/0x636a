@@ -1,5 +1,8 @@
 ---
 title: "DNS Server with Bind9"
+sidebar:
+  order: 10
+  label: "Overview"
 ---
 
 In an effort to simulate the internet infrastructure, I've built a self-contained environment that integrates both authoritative and recursive DNS servers. This virtual production system allows me to emulate a real-world network setup while exploring ethical hacking, advanced network security, and DNS architecture—all without relying on live production servers. This setup not only deepens my understanding of core internet protocols but also offers a safe space for experimentation and learning.

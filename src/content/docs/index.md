@@ -1,26 +1,41 @@
 ---
-title: XBook
-description: Christian Jacobe's personal knowledge base for infrastructure engineering and cybersecurity.
-template: splash
-hero:
-  title: XBook
-  tagline: A personal knowledge base for infrastructure engineering and cybersecurity.
-  actions:
-    - text: Explore the documentation
-      link: /xti4n/infrastructure/
-      icon: right-arrow
-    - text: About this notebook
-      link: /xti4n/about/
-      variant: minimal
+title: Start here
+description: XBook is a personal knowledge base for infrastructure engineering and cybersecurity.
+template: doc
+sidebar:
+  order: 1
+  label: Start here
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+XBook collects documentation on infrastructure engineering and controlled security learning environments.
 
-<div class="home-kicker">Knowledge library</div>
+## Infrastructure
 
-<CardGrid>
-  <LinkCard title="Infrastructure" description="Virtualization, operating systems, DNS, and mail services." href="/xti4n/infrastructure/" />
-  <LinkCard title="Security Lab Notes" description="Documented work from controlled learning environments." href="/xti4n/lab-notes/" />
-  <LinkCard title="Virtualization" description="Configuration and administration of virtual machines." href="/xti4n/infrastructure/virtualization/" />
-  <LinkCard title="About XBook" description="About Christian Jacobe and the purpose of this notebook." href="/xti4n/about/" />
-</CardGrid>
+### Virtualization
+
+- [Hyper-V](/xti4n/infrastructure/virtualization/hyper-v/)
+- [VirtualBox](/xti4n/infrastructure/virtualization/virtualbox/)
+
+### Operating Systems
+
+- [Installing Alpine Linux](/xti4n/infrastructure/operating-systems/alpine-linux/)
+- [Installing CentOS](/xti4n/infrastructure/operating-systems/centos/)
+
+### DNS
+
+- [DNS Server with Bind9](/xti4n/infrastructure/dns/)
+
+### Mail
+
+- [Mail Server with Postfix and Dovecot](/xti4n/infrastructure/mail/)
+
+## Security Labs
+
+These previously published notes may reflect older software, configurations and incomplete exercises.
+
+- [Metasploitable3](/xti4n/security-labs/metasploitable3/)
+- [Security awareness project](/xti4n/security-labs/security-awareness-project/)
+
+The Web Security track is archived until substantive documentation is available.
+
+See [About](/xti4n/about/) for the background of this notebook.

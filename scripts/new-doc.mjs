@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 const [slug,title] = process.argv.slice(2);
-if (!slug || !title || !/^[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)+$/.test(slug) || !['infrastructure','lab-notes'].includes(slug.split('/')[0])) {
+if (!slug || !title || !/^[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)+$/.test(slug) || !['infrastructure','security-labs'].includes(slug.split('/')[0])) {
   console.error('Usage: npm run docs:new -- infrastructure/section/page-name "Page title"');
   process.exit(1);
 }

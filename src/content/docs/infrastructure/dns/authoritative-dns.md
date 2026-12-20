@@ -1,5 +1,8 @@
 ---
 title: "Authoritative DNS Server Setup"
+sidebar:
+  order: 20
+  label: "Authoritative DNS"
 ---
 
 We will now configure our authoritative DNS server to answer DNS queries for our home lab network infrastructure.

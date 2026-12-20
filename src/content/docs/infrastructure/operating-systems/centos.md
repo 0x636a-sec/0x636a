@@ -1,5 +1,8 @@
 ---
 title: "Installing CentOS"
+sidebar:
+  order: 20
+  label: "CentOS"
 ---
 
 ## Configuring the CentOS Installation

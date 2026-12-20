@@ -1,5 +1,8 @@
 ---
 title: "Installing Alpine Linux"
+sidebar:
+  order: 10
+  label: "Alpine Linux"
 ---
 
 ## Setting Up Alpine Linux

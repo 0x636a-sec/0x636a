@@ -1,5 +1,8 @@
 ---
 title: "Metasploitable3"
+sidebar:
+  order: 10
+  label: "Overview"
 ---
 
 ## What is Metasploitable3?&#x20;

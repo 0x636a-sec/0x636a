@@ -1,5 +1,8 @@
 ---
 title: "Unreal IRCD: Shell Access via Metasploit & Root via Docker"
+sidebar:
+  order: 50
+  label: "Unreal IRCD"
 ---
 
 ## Vulnerability Analysis: Manual Analysis

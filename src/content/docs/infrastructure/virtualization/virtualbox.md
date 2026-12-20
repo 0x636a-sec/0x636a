@@ -1,5 +1,8 @@
 ---
 title: "Virtual Box"
+sidebar:
+  order: 20
+  label: "VirtualBox"
 ---
 
 ## Installation

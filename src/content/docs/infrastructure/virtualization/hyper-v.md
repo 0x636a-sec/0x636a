@@ -1,5 +1,8 @@
 ---
 title: "Hyper-V"
+sidebar:
+  order: 10
+  label: "Hyper-V"
 ---
 
 ## **Enabling the Hyper-V**&#x20;

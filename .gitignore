@@ -1,0 +1,14 @@
+.next/
+out/
+node_modules/
+.source/
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+
+# Generated documentation, never edit directly
+content/docs/
+public/xbook-assets/
+*.tsbuildinfo
+next-env.d.ts

@@ -208,3 +208,136 @@ The ten-page image-based report was checked separately. Each page produced patte
 - Fetch the authoritative remote main commit and rebase/cherry-pick the phase commits onto it; the local snapshot has the same verified tree but a different commit ID.
 
 No publication approval is implied by a green build.
+
+## Asset triage — owner decision matrix
+
+One row per flagged asset. References were resolved from the 17 actual exported documentation pages (decoded asset URLs, excluding redirect HTML). `unreferenced` means no current published page links to the asset, not that it is private: the build still exports every original asset. Recommendations are conservative, pending owner approval. No sensitive values are reproduced.
+
+| Original asset path | Finding category | Referencing published page(s) | Suggested action |
+|---|---|---|---|
+| `.gitbook/assets/My Basic Network Scan_d10nsy.pdf` | PDF text, domain, email, IP address (non-global) | `/xti4n/security-labs/metasploitable3/vulnerability-analysis/` | replace |
+| `.gitbook/assets/NMAP vulnscan.pdf` | PDF text / raster OCR, domain, IP address (non-global), personal identifier, metadata (personal identifier) | `/xti4n/security-labs/metasploitable3/vulnerability-analysis/` | replace |
+| `.gitbook/assets/Penetration Testing Report - Metasploitable3.pdf` | PDF text, IP address (global-shaped), IP address (non-global), personal identifier, metadata (personal identifier) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | replace |
+| `.gitbook/assets/Test.png` | hostname, IP address (non-global), metadata (domain, hostname) | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/Test200.png` | domain, email, hostname | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/Untitled Diagram.drawio (1).png` | hostname, IP address (non-global), metadata (domain, hostname) | unreferenced | move out of the public repo |
+| `.gitbook/assets/ZAP by Checkmarx Scanning Report (1).pdf` | PDF text, credential-like, domain | unreferenced | move out of the public repo |
+| `.gitbook/assets/ZAP by Checkmarx Scanning Report (2).pdf` | PDF text, credential-like, domain | `/xti4n/security-labs/metasploitable3/vulnerability-analysis/` | replace |
+| `.gitbook/assets/ZAP by Checkmarx Scanning Report.pdf` | PDF text, credential-like, domain | unreferenced | move out of the public repo |
+| `.gitbook/assets/drawio.drawio (2).png` | IP address (non-global), metadata (domain, hostname) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (1).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (100).png` | email, hostname | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (101).png` | email, hostname | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (102).png` | email, hostname | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (103).png` | email, hostname | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (107).png` | email, hostname | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (11).png` | hostname | `/xti4n/infrastructure/dns/authoritative-dns/` | crop-or-redact |
+| `.gitbook/assets/image (112).png` | email, hostname | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (113).png` | email, hostname | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (114).png` | IP address (global-shaped) | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (115).png` | IP address (non-global) | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (117).png` | domain, email | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (118).png` | domain, email, hostname | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (119).png` | domain, email | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (120).png` | IP address (non-global) | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (129).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (130).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (131).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (132).png` | hostname, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (133).png` | IP address (global-shaped), IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (134).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (135).png` | IP address (global-shaped), IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (136).png` | IP address (global-shaped), IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (137).png` | hostname, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (138).png` | hostname, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (139).png` | hostname, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (140).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (141).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (142).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (143).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (144).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (145).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (146).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (147).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (148).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (149).png` | IP address (global-shaped) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (152).png` | domain, IP address (global-shaped) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (153).png` | IP address (global-shaped) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (158).png` | domain, IP address (non-global) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (159).png` | IP address (non-global) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (16).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (160).png` | domain, IP address (non-global) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (161).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (165).png` | credential-like, IP address (non-global) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (167).png` | credential-like, IP address (non-global) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (168).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (169).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (17).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (170).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (171).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (172).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (173).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (174).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (175).png` | IP address (global-shaped), IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (177).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (178).png` | IP address (global-shaped) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (180).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (181).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (182).png` | credential-like | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (183).png` | credential-like | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (185).png` | IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (191).png` | credential-like | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (194).png` | credential-like, domain, email, IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (196).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (2).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (20).png` | domain, IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (203).png` | IP address (global-shaped) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (204).png` | IP address (global-shaped) | `/xti4n/security-labs/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/` | crop-or-redact |
+| `.gitbook/assets/image (205).png` | credential-like, IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (216).png` | IP address (non-global) | `/xti4n/infrastructure/virtualization/hyper-v/` | crop-or-redact |
+| `.gitbook/assets/image (217).png` | hostname | `/xti4n/infrastructure/dns/` | crop-or-redact |
+| `.gitbook/assets/image (218).png` | credential-like, email, hostname | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (219).png` | credential-like, email, hostname | `/xti4n/infrastructure/dns/recursive-dns/` | crop-or-redact |
+| `.gitbook/assets/image (220).png` | credential-like, email, hostname | `/xti4n/infrastructure/dns/recursive-dns/` | crop-or-redact |
+| `.gitbook/assets/image (23).png` | hostname | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (230).png` | domain | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (231).png` | domain | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (24).png` | domain | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (25).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (26).png` | IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (27).png` | IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (28).png` | IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (3).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (32).png` | credential-like, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (34).png` | credential-like, IP address (non-global) | `/xti4n/security-labs/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/` | crop-or-redact |
+| `.gitbook/assets/image (38).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (4).png` | IP address (non-global) | `/xti4n/infrastructure/mail/postfix/` | crop-or-redact |
+| `.gitbook/assets/image (5).png` | hostname | `/xti4n/infrastructure/mail/postfix/` | crop-or-redact |
+| `.gitbook/assets/image (52).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (53).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (54).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (57).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (58).png` | domain, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (6).png` | IP address (global-shaped), IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (67).png` | IP address (non-global) | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/image (68).png` | IP address (non-global) | `/xti4n/infrastructure/virtualization/virtualbox/` | crop-or-redact |
+| `.gitbook/assets/image (69).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (7).png` | IP address (global-shaped), IP address (non-global) | `/xti4n/infrastructure/operating-systems/centos/` | crop-or-redact |
+| `.gitbook/assets/image (70).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (8).png` | credential-like, email, hostname | `/xti4n/infrastructure/dns/authoritative-dns/` | crop-or-redact |
+| `.gitbook/assets/image (95).png` | hostname, IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (96).png` | IP address (global-shaped), IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (97).png` | IP address (global-shaped), IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (98).png` | IP address (non-global) | unreferenced | move out of the public repo |
+| `.gitbook/assets/image (99).png` | credential-like, email, hostname | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+| `.gitbook/assets/test300.png` | domain, email | `/xti4n/security-labs/security-awareness-project/` | crop-or-redact |
+
+Total flagged assets: **116**. Referenced: **46**; unreferenced: **70**.
+
+Suggested actions: crop-or-redact: 42, move out of the public repo: 70, replace: 4.
+
+No asset has been changed, removed, or moved. A recommendation to move out of the public repo is not authorization to delete the file or alter Git history. Any confirmed harmless lab-only finding may be reclassified as keep by the owner.
+
+The review-only contact sheets are stored outside the repository. OCR-recognized text regions are obscured on derived thumbnails to avoid duplicating possible sensitive values. Inspect the original asset locally at its labeled path before deciding. OCR masking is not a guarantee that all sensitive material is obscured. The original assets have not been altered.
+
+A SHA-pinned Gitleaks CI workflow has been added for pull requests and pushes to main, with read-only contents permission, history checkout, and comments/artifacts/summary disabled. It has not been run locally or remotely. The Git history scan and owner decisions remain mandatory publication gates.

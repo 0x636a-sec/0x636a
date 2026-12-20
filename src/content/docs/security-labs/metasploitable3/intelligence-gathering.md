@@ -1,5 +1,8 @@
 ---
 title: "Intelligence Gathering"
+sidebar:
+  order: 20
+  label: "Intelligence Gathering"
 ---
 
 ## Passive Reconnaissance (Skipped)

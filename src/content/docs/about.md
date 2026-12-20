@@ -12,6 +12,6 @@ Welcome to my Personal Gitbook! Here you'll get an overview of all the notes and
 
 ## Homelab
 
-[Homelab Config](/xti4n/infrastructure/)
+[Infrastructure](/xti4n/#infrastructure)
 
-[Homelab Projects](/xti4n/lab-notes/)
+[Security Labs](/xti4n/#security-labs)

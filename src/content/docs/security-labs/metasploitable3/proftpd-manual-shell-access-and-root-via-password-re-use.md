@@ -1,5 +1,8 @@
 ---
 title: "ProFTPD: Manual Shell Access & Root via Password Re-use"
+sidebar:
+  order: 40
+  label: "ProFTPD"
 ---
 
 Exploiting the Pro FTPD vulnerability is often simplified using MSF Console, I’ve always been curious about the intricacies of a manual exploitation process. What’s it really like to dig into the nitty-gritty without relying on automated tools?

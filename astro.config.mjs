@@ -16,9 +16,24 @@ export default defineConfig({
       editLink: { baseUrl: 'https://github.com/CJacobe92/xti4n/edit/main/' },
       customCss: ['./src/styles/xbook.css'],
       sidebar: [
-        { label: 'Overview', items: [{ label: 'Home', slug: '' }, { label: 'About', slug: 'about' }] },
-        { label: 'Infrastructure', items: [{ autogenerate: { directory: 'infrastructure' } }] },
-        { label: 'Security Lab Notes', items: [{ autogenerate: { directory: 'lab-notes' } }] },
+        { label: 'Start here', slug: '' },
+        { label: 'About', slug: 'about' },
+        {
+          label: 'Infrastructure', collapsed: false,
+          items: [
+            { label: 'Virtualization', collapsed: true, items: [{ autogenerate: { directory: 'infrastructure/virtualization', collapsed: true } }] },
+            { label: 'Operating Systems', collapsed: true, items: [{ autogenerate: { directory: 'infrastructure/operating-systems', collapsed: true } }] },
+            { label: 'DNS', collapsed: true, items: [{ autogenerate: { directory: 'infrastructure/dns', collapsed: true } }] },
+            { label: 'Mail', collapsed: true, items: [{ autogenerate: { directory: 'infrastructure/mail', collapsed: true } }] },
+          ],
+        },
+        {
+          label: 'Security Labs', collapsed: false,
+          items: [
+            { label: 'Metasploitable3', collapsed: true, items: [{ autogenerate: { directory: 'security-labs/metasploitable3', collapsed: true } }] },
+            { slug: 'security-labs/security-awareness-project' },
+          ],
+        },
       ],
     }),
   ],

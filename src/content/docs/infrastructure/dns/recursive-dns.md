@@ -1,5 +1,8 @@
 ---
 title: "Recursive DNS Server Setup"
+sidebar:
+  order: 30
+  label: "Recursive DNS"
 ---
 
 ashIn the vast landscape of the Domain Name System (DNS), recursive DNS servers play a critical role as intermediaries, tirelessly working behind the scenes to resolve queries for end-users. Unlike authoritative DNS servers, which hold direct records for domains, recursive servers navigate through the hierarchy of DNS servers to fetch the required information. In this guide, we will delve into the configuration of a recursive DNS server, empowering our home lab network with efficient and streamlined name resolution capabilities.

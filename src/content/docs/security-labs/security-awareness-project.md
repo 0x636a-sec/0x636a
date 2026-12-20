@@ -1,6 +1,9 @@
 ---
 title: "Go Phish: Ethical Phishing Campaigns for Awareness"
 description: "Author: CJacobe                                                        Date: 1/18/2025"
+sidebar:
+  order: 20
+  label: "Security Awareness Project"
 ---
 
 During my hands-on task for the Cybercrime Security Course, I faced difficulties in crafting a convincing ethical spoofing email to educate clients or employees. The goal was to create an email that would encourage recipients to click without raising suspicion about the sender's address. Initially, I attempted using ZPhisher along with free trial SMTP server services, but my accounts were frequently blocked.

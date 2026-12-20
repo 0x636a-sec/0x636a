@@ -341,3 +341,7 @@ No asset has been changed, removed, or moved. A recommendation to move out of th
 The review-only contact sheets are stored outside the repository. OCR-recognized text regions are obscured on derived thumbnails to avoid duplicating possible sensitive values. Inspect the original asset locally at its labeled path before deciding. OCR masking is not a guarantee that all sensitive material is obscured. The original assets have not been altered.
 
 A SHA-pinned Gitleaks CI workflow has been added for pull requests and pushes to main, with read-only contents permission, history checkout, and comments/artifacts/summary disabled. It has not been run locally or remotely. The Git history scan and owner decisions remain mandatory publication gates.
+
+## Owner review
+
+The owner reviewed the findings above and attests that the flagged screenshots and PDFs are fictitious lab material, with no client, employer, or real personal data. Decision: retain all flagged assets. Metadata was stripped from the five assets with metadata findings: NMAP vulnscan.pdf, Penetration Testing Report - Metasploitable3.pdf, Test.png, Untitled Diagram.drawio (1).png, drawio.drawio (2).png.

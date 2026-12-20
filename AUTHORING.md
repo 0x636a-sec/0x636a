@@ -1,37 +1,30 @@
 # Authoring XBook
 
-XBook is a Markdown-first documentation site. The original GitBook files are the source of truth, not the generated MDX files.
+XBook is a static Astro + Starlight knowledge base. The active source is **src/content/docs/**. The root GitBook-era files (`README.md`, `SUMMARY.md`, `homelab-config/`, `homelab-projects/`) are retained unchanged as a historical archive. Do not edit the archive for new publication work.
 
 ## Create and edit pages
 
-- Open and edit existing Markdown files in your preferred editor or directly in GitHub.
-- Create a page using `npm run docs:new -- section/page-name "Page title"`, or create a Markdown file yourself.
-- For a section landing page, use `section/README.md`. Nested directories become navigation folders.
-- To explicitly control page order, edit the existing `SUMMARY.md` list. New Markdown pages not listed there are automatically appended to their folder.
-- A page title can be set using YAML frontmatter (`title: "Page title"`) or the first level-one heading. Optional `description` frontmatter is supported.
-- Use standard Markdown headings, tables, lists, links, fenced code and images.
+- Create or edit a Markdown file in `src/content/docs/infrastructure/` or `src/content/docs/lab-notes/` in your editor, or use the page's **Edit page** link on GitHub.
+- Create a new page with `npm run docs:new -- infrastructure/network-services/my-page "Page title"`.
+- Directories become navigation groups automatically. Add an `index.md` inside a directory for an overview page. Use standard Markdown and YAML frontmatter containing `title`; optional `description` and `sidebar.order` control metadata and ordering.
+- The homepage uses `src/content/docs/index.mdx`. Add an entirely new top-level area to the sidebar in `astro.config.mjs`.
 
-## Images and downloads
+## Images and attachments
 
-Keep images and downloadable files in `.gitbook/assets/`. Use relative Markdown links from your source page. Existing GitBook assets and their exact filenames are kept; for new files prefer short, lowercase names without spaces. Avoid linking to generated `public/xbook-assets/` directly.
+Original assets remain in `.gitbook/assets/`. Place new images or downloads there and reference them as `/xti4n/xbook-assets/my-image.png` in Markdown. Use descriptive filenames without spaces for new files. The build copies assets into `public/xbook-assets/` and checks that the exported bytes match the originals.
 
-## Preview and validate
+Existing articles retain their prior routes as redirects. When moving or renaming a published page, add its old and new paths to `scripts/legacy-routes.json`.
+
+## Preview and publish
 
 ```bash
 npm ci
-npm run docs:prepare
 npm run dev
 npm test
 npm run typecheck
 npm run build
 ```
 
-The dev server is at http://localhost:3000. Run the prepare command again after changing Markdown or adding assets (restart dev if new routes do not appear). For a production export matching GitHub Pages, run `NEXT_PUBLIC_BASE_PATH=/xti4n npm run build`. The export is in `out/`.
+The development URL is printed by Astro; the site is served at the `/xti4n/` base path. The export is in `dist/`. Merge verified changes into `main` to trigger GitHub Actions and update the existing Pages website.
 
-The `content/docs/` and `public/xbook-assets/` directories are generated and intentionally ignored. Do not edit them. The build will fail if a listed document or referenced local image is missing.
-
-## Publish
-
-Create a branch or edit via GitHub, validate it, and merge into `main`. The GitHub Actions Pages workflow deploys the resulting static export. Before the first deployment, enable GitHub Actions as the Pages source in the repository settings. The publishing pipeline does not require a runtime server or database.
-
-Existing GitBook-specific metadata and source syntax are retained in the original files; Fumadocs renders converted equivalents, so exact visual styling may differ from GitBook. Only the existing repository content is migrated; review any new articles before publishing.
+The export verifies local links, compatibility redirects, the Pagefind index, and all original asset bytes. Content is public by default; do not put private assessments, secrets, or confidential evidence in this repository.

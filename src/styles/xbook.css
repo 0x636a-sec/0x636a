@@ -1,0 +1,57 @@
+:root {
+  --sl-font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sl-color-accent-low: #182b34;
+  --sl-color-accent: #7ac7c3;
+  --sl-color-accent-high: #d1f5f0;
+  --sl-color-white: #ecf2f2;
+  --sl-color-gray-1: #c8d1d3;
+  --sl-color-gray-2: #a6b5b9;
+  --sl-color-gray-3: #7c9297;
+  --sl-color-gray-4: #4c6268;
+  --sl-color-gray-5: #25343a;
+  --sl-color-gray-6: #151f24;
+  --sl-color-black: #10191e;
+  --sl-content-width: 48rem;
+  --sl-sidebar-width: 18rem;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #e1f3f0;
+  --sl-color-accent: #176965;
+  --sl-color-accent-high: #113f40;
+  --sl-color-white: #15272c;
+  --sl-color-gray-1: #253e44;
+  --sl-color-gray-2: #48626a;
+  --sl-color-gray-3: #576e74;
+  --sl-color-gray-4: #81949a;
+  --sl-color-gray-5: #d2dfe0;
+  --sl-color-gray-6: #f2f7f7;
+  --sl-color-gray-7: #f7faf9;
+  --sl-color-black: #fff;
+}
+.site-title {
+  font-size: 1.15rem;
+  letter-spacing: -0.035em;
+  font-weight: 750;
+}
+h1, h2, h3 { letter-spacing: -0.028em; }
+.sl-markdown-content :is(img, video) {
+  max-width: 100%;
+  height: auto;
+  border-radius: .65rem;
+  border: 1px solid var(--sl-color-gray-5);
+}
+.sl-markdown-content a { text-underline-offset: .17em; }
+.hero {
+  max-width: 74rem;
+  padding-block: clamp(3rem, 8vw, 6rem);
+  border-bottom: 1px solid var(--sl-color-gray-5);
+  margin-bottom: clamp(1.25rem, 3vw, 2.5rem);
+}
+.hero h1 { font-size: clamp(3rem, 7vw, 5.75rem); line-height: 1.02; letter-spacing: -.065em; }
+.hero .tagline { max-width: 39rem; font-size: clamp(1rem, 2vw, 1.4rem); line-height: 1.55; }
+.hero .action { border-radius: .5rem; }
+.home-kicker { color: var(--sl-color-gray-2); font-weight: 650; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.25rem; }
+.sl-link-card { background: var(--sl-color-gray-6); border-radius: .8rem; transition: border-color .2s, background .2s; }
+.sl-link-card:hover { border-color: var(--sl-color-accent); background: var(--sl-color-accent-low); }
+.sl-link-card .title { letter-spacing: -.02em; }
+@media (prefers-reduced-motion: reduce) { .sl-link-card { transition: none; } }

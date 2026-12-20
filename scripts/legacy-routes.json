@@ -1,0 +1,22 @@
+{
+  "/homelab-config/virtual-box/": "/infrastructure/virtualization/virtualbox/",
+  "/homelab-config/hyper-v/": "/infrastructure/virtualization/hyper-v/",
+  "/homelab-config/dns-server-with-bind9/": "/infrastructure/network-services/dns/legacy-notes/",
+  "/homelab-config/dns-server-with-bind9-1/": "/infrastructure/network-services/dns/",
+  "/homelab-config/dns-server-with-bind9-1/installing-alpine-linux/": "/infrastructure/network-services/dns/alpine-linux/",
+  "/homelab-config/dns-server-with-bind9-1/authoritative-dns-server-setup/": "/infrastructure/network-services/dns/authoritative-dns/",
+  "/homelab-config/dns-server-with-bind9-1/recursive-dns-server-setup/": "/infrastructure/network-services/dns/recursive-dns/",
+  "/homelab-config/mail-server-with-postfix-and-dovecot/": "/infrastructure/network-services/mail/",
+  "/homelab-config/mail-server-with-postfix-and-dovecot/installing-centos/": "/infrastructure/network-services/mail/centos/",
+  "/homelab-config/mail-server-with-postfix-and-dovecot/installing-postfix/": "/infrastructure/network-services/mail/postfix/",
+  "/homelab-projects/go-phish-ethical-phishing-campaigns-for-awareness/": "/lab-notes/awareness/project-notes/",
+  "/homelab-projects/metasploitable3/": "/lab-notes/systems/metasploitable3/",
+  "/homelab-projects/metasploitable3/intelligence-gathering/": "/lab-notes/systems/metasploitable3/intelligence-gathering/",
+  "/homelab-projects/metasploitable3/vulnerability-analysis/": "/lab-notes/systems/metasploitable3/vulnerability-analysis/",
+  "/homelab-projects/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/": "/lab-notes/systems/metasploitable3/unreal-ircd-shell-access-via-metasploit-and-root-via-docker/",
+  "/homelab-projects/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/": "/lab-notes/systems/metasploitable3/proftpd-manual-shell-access-and-root-via-password-re-use/",
+  "/homelab-projects/dvwa/": "/lab-notes/web/dvwa/",
+  "/homelab-projects/dvwa/gaining-web-shell-access-on-dvwa-using-file-upload/": "/lab-notes/web/dvwa/gaining-web-shell-access-on-dvwa-using-file-upload/",
+  "/homelab-config/": "/infrastructure/",
+  "/homelab-projects/": "/lab-notes/"
+}

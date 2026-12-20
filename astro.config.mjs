@@ -16,13 +16,14 @@ export default defineConfig({
       editLink: { baseUrl: 'https://github.com/CJacobe92/xti4n/edit/main/' },
       customCss: ['./src/styles/custom.css'],
       head: [
-        { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
-        { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' } },
         {
           tag: 'link',
           attrs: {
-            rel: 'stylesheet',
-            href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap',
+            rel: 'preload',
+            href: '/xti4n/fonts/inter-variable.woff2',
+            as: 'font',
+            type: 'font/woff2',
+            crossorigin: 'anonymous',
           },
         },
         {

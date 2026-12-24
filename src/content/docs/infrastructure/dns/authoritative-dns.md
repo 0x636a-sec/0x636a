@@ -13,15 +13,15 @@ We will now configure our authoritative DNS server to answer DNS queries for our
 
    `doas apk update`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(8\).png)
+![](/0x636a/xbook-assets/image%20\(8\).png)
 
 2. Install bind9 using `doas apk add bind`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(9\).png)
+![](/0x636a/xbook-assets/image%20\(9\).png)
 
 3. Confirm that the bind9 is properly by issuing `named -v`
 
-![](/xti4n/xbook-assets/image%20\(10\).png)
+![](/0x636a/xbook-assets/image%20\(10\).png)
 
 ## Configuring named.conf
 
@@ -118,7 +118,7 @@ mail    IN      A       172.16.16.10
 
    `doas named-checkzone aidentrix.lan /var/bind/aidentrix.lan/db.forward`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(11\).png)
+![](/0x636a/xbook-assets/image%20\(11\).png)
 
 ## Create the reverse lookup zone
 
@@ -148,7 +148,7 @@ mail    IN      A       172.16.16.10
 
    `doas named-checkzone 16.16.172.in-addr.arpa /var/bind/aidentrix.lan/db.reverse`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(12\).png)
+![](/0x636a/xbook-assets/image%20\(12\).png)
 
 5. Restarted the bind service using `doas rc-service named restart`
 

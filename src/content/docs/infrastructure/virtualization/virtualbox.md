@@ -10,11 +10,11 @@ sidebar:
 1. Download VirtualBox from **[https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)** or go to Google and search for **VirtualBox download**.
 2. Select the appropriate VirtualBox installation for your host system.
 
-![](/xti4n/xbook-assets/image%20\(198\).png)
+![](/0x636a/xbook-assets/image%20\(198\).png)
 
 3. Don't forget to download the extension pack as well. This will allow us to use the NVME feature (If you are using an NVME SSD)
 
-![](/xti4n/xbook-assets/image%20\(199\).png)
+![](/0x636a/xbook-assets/image%20\(199\).png)
 
 4. Run the VirtualBox setup and hit Next until you finished the installation (We are just using the default configurations).
 5. Install the VirtualBox extension pack. Just hit Accept and hit Next to finish the installation.
@@ -27,23 +27,23 @@ I would like to have the capability to utilize VBoxManage to make changes on my 
 
 1. To check if VBoxManage is installed open a terminal and type **VBoxManage --version**. If it did not show any version number just like below, then it is not yet configured on your host machine.
 
-![](/xti4n/xbook-assets/image%20\(84\).png)
+![](/0x636a/xbook-assets/image%20\(84\).png)
 
 2. On your windows computer, open a run command (Window keys + R) and type **sysdm.cpl** to open System Properties.
 
-![](/xti4n/xbook-assets/image%20\(201\).png)
+![](/0x636a/xbook-assets/image%20\(201\).png)
 
 3. Then on the **System Properties,** go to **Advanced**>**Environmental Variables.**
 
-![](/xti4n/xbook-assets/image%20\(81\).png)
+![](/0x636a/xbook-assets/image%20\(81\).png)
 
 4. On the Environment Variables > Click **New** and on the **Variable Name** type **Path**
 
-![](/xti4n/xbook-assets/image%20\(202\).png)
+![](/0x636a/xbook-assets/image%20\(202\).png)
 
 5. On the **Variable value** we will use the **Browse Directory** to fill up that information. Click Browse Directory and go to the path **C:\Program Files\Oracle\VirtualBox** and click **OK**&#x20;
 
-![](/xti4n/xbook-assets/image%20\(86\).png)
+![](/0x636a/xbook-assets/image%20\(86\).png)
 
 6. Once added restart your terminal if open and run the **VBoxManage --version** just like earlier and it show the appropriate version number.
 
@@ -58,7 +58,7 @@ We want to enable the headless mode by default. It will make things easier if we
    ```
 2. Now when you start a virtual machine, you don't need to specifically start it on headless mode all you have to is to click start and it will launch in headless mode by default. When you close the virtual machine window it will give you an option to continue running the VM on the background.
 
-![](/xti4n/xbook-assets/image%20\(200\).png)
+![](/0x636a/xbook-assets/image%20\(200\).png)
 
 ## Isolate NAT Network Setup
 
@@ -67,7 +67,7 @@ On my setup I used an isolate NAT Network for added security for example to avoi
 1. On **VirtualBox** go to **File**>**Tools**>**Network Manager**
 2. Select **NAT Networks**
 
-![](/xti4n/xbook-assets/image%20\(68\).png)
+![](/0x636a/xbook-assets/image%20\(68\).png)
 
 3. Under General Options setup your preferred NAT Network name and IPv4 Prefix. In my case I am using a Class A IP Address.
 
@@ -81,21 +81,21 @@ We can easily spawn a Kali Linux VM in seconds by downloading the VDI from the o
 
 1. Go to [https://www.kali.org/](https://www.kali.org/) and click Download
 
-![](/xti4n/xbook-assets/image%20\(88\).png)
+![](/0x636a/xbook-assets/image%20\(88\).png)
 
 2. Select Installer Images
 
-![](/xti4n/xbook-assets/image%20\(89\).png)
+![](/0x636a/xbook-assets/image%20\(89\).png)
 
 3. Click the download button on the Installer Image Card
 
-![](/xti4n/xbook-assets/image%20\(90\).png)
+![](/0x636a/xbook-assets/image%20\(90\).png)
 
 ### Preparing VirtualBox for Kali VM
 
 1. On VirtualBox click **New**
 
-![](/xti4n/xbook-assets/image%20\(91\).png)
+![](/0x636a/xbook-assets/image%20\(91\).png)
 
 2. Under **Create Virtual Machine** > **Name and Operating System** enter the following configuration
 
@@ -106,20 +106,20 @@ We can easily spawn a Kali Linux VM in seconds by downloading the VDI from the o
    * Subtype: Ubuntu
    * Version: Ubuntu (64-bit)
 
-![](/xti4n/xbook-assets/image%20\(92\).png)
+![](/0x636a/xbook-assets/image%20\(92\).png)
 
 3. Select **Hardware** and set the **Base Memory** and **Processors** to the following configuration:
 
    * **Base Memory:** 4096 mb ----> On my setup I used 8192 mb but 4096 should be enough
    * **Processors:** 2 ----> This is the sweet spot as per other users
 
-![](/xti4n/xbook-assets/image%20\(93\).png)
+![](/0x636a/xbook-assets/image%20\(93\).png)
 
 4. Select **Hard Disk** and set your disk space size. The recommended from Kali Linux is 20gb but here I will be setting up at least 40gb.
 
    * **Hard Disk File Location and Size:** 40gb | Keep the location default or select your preferred path
    * **Hard Disk File Type and Variant:** Pre-allocate Full Size
 
-![](/xti4n/xbook-assets/image%20\(94\).png)
+![](/0x636a/xbook-assets/image%20\(94\).png)
 
 5. Click **Finish** to complete your Kali installation

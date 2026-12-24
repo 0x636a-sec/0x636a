@@ -5,8 +5,8 @@ import redirects from './legacy-routes.json' with {type:'json'};
 import { decodeAttribute, verifyRedirect, hasFragment } from './verify-urls.mjs';
 
 const out = 'dist';
-const base = '/xti4n';
-const origin = 'https://cjacobe92.github.io';
+const base = '/0x636a';
+const origin = 'https://0x636a-sec.github.io';
 const walk = async dir => (await readdir(dir,{recursive:true,withFileTypes:true})).filter(x=>x.isFile()).map(x=>path.join(x.parentPath,x.name));
 const exists=async p=>{try{return (await stat(p)).isFile()}catch{return false}};
 const assets = await walk('.gitbook/assets');

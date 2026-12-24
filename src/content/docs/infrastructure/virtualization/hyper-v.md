@@ -12,19 +12,19 @@ sidebar:
 1. On your Windows 10/Windows 11 machine, open the Run dialog by pressing the **Windows + R** keys.
 2. Once opened, type `appwiz.cpl` and press **Enter**.
 
-![](/xti4n/xbook-assets/image%20\(207\).png)
+![](/0x636a/xbook-assets/image%20\(207\).png)
 
 3. This command will take you directly to the **Programs and Features** section of the Control Panel.
 
-![](/xti4n/xbook-assets/image%20\(208\).png)
+![](/0x636a/xbook-assets/image%20\(208\).png)
 
 4. Once the Programs and Features page is opened click on Turn Windows Features on or off.
 
-![](/xti4n/xbook-assets/image%20\(209\).png)
+![](/0x636a/xbook-assets/image%20\(209\).png)
 
 5. Click the checkbox right next to Hyper-V to enable the feature and click Ok.
 
-![](/xti4n/xbook-assets/image%20\(210\).png)
+![](/0x636a/xbook-assets/image%20\(210\).png)
 
 6. The installation will start, and a restart is required. Make sure you saved all of your documents if you have any! :smile:
 
@@ -32,17 +32,17 @@ sidebar:
 
 1. On your windows computer, right click on the Windows Icon.
 
-![](/xti4n/xbook-assets/image%20\(211\).png)
+![](/0x636a/xbook-assets/image%20\(211\).png)
 
 2. A context menu will open, select Terminal (Admin)
 
-![](/xti4n/xbook-assets/image%20\(212\).png)
+![](/0x636a/xbook-assets/image%20\(212\).png)
 
 3. On the PowerShell terminal type the following command below:
 
    `DISM /Online /Enable-Feature /All /FeatureName:Microsoft-Hyper-V`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(214\).png)
+![](/0x636a/xbook-assets/image%20\(214\).png)
 
 4. It will enable the Hyper-V feature, and a restart is required to complete the process.
 
@@ -57,7 +57,7 @@ We want to make sure that our laboratory is on an isolated network for security 
 
    `Get-NetAdapter -Name "vEthernet (WANSwitch)"`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(215\).png)
+![](/0x636a/xbook-assets/image%20\(215\).png)
 
 3. Next is we will assign a static IP on the Virtual Network Adapter that we just created. The IP Address value that we will be assigning will be our Network's default gateway. This can be done using the following command`"Net-NetIPAddress"`.
 
@@ -67,7 +67,7 @@ We want to make sure that our laboratory is on an isolated network for security 
 
    `New-NetNat -Name MyWanNatNetwork -InternalIPInterfaceAddressPrefix 10.10.100.0/24`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(216\).png)
+![](/0x636a/xbook-assets/image%20\(216\).png)
 
 ## Additional Information
 

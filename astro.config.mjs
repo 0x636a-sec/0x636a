@@ -3,24 +3,24 @@ import starlight from '@astrojs/starlight';
 import redirects from './scripts/legacy-routes.json' with { type: 'json' };
 
 export default defineConfig({
-  site: 'https://cjacobe92.github.io',
-  base: '/xti4n',
+  site: 'https://0x636a-sec.github.io',
+  base: '/0x636a',
   trailingSlash: 'always',
   output: 'static',
-  redirects: Object.fromEntries(Object.entries(redirects).map(([from, to]) => [from, '/xti4n' + to])),
+  redirects: Object.fromEntries(Object.entries(redirects).map(([from, to]) => [from, '/0x636a' + to])),
   integrations: [
     starlight({
       title: 'XBook',
       description: 'A personal knowledge base for infrastructure engineering and cybersecurity.',
-      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/cjacobe92' }],
-      editLink: { baseUrl: 'https://github.com/CJacobe92/xti4n/edit/main/' },
+      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/0x636a-sec' }],
+      editLink: { baseUrl: 'https://github.com/0x636a-sec/0x636a/edit/main/' },
       customCss: ['./src/styles/custom.css'],
       head: [
         {
           tag: 'link',
           attrs: {
             rel: 'preload',
-            href: '/xti4n/fonts/inter-variable.woff2',
+            href: '/0x636a/fonts/inter-variable.woff2',
             as: 'font',
             type: 'font/woff2',
             crossorigin: 'anonymous',

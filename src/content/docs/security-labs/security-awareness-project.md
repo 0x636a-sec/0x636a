@@ -14,7 +14,7 @@ Hey there! 📡 Just a quick heads-up: I'm not a Network Engineer, so my diagram
 
 ### Infrastructure Overview
 
-![My WAN Network acting as Public WWW](/xti4n/xbook-assets/Test.png)
+![My WAN Network acting as Public WWW](/0x636a/xbook-assets/Test.png)
 
 *My WAN Network acting as Public WWW*
 
@@ -34,7 +34,7 @@ IMAP Server: [https://www.linuxbabe.com/mail-server/secure-email-server-ubuntu-p
 2. Docker pull the Go Phish image from [here ](https://hub.docker.com/r/gophish/gophish/)
 3. For persistence we will create our config.json for Go Phish container. Change directory to **/opt** and make a directory with a name of  **gophish**
 
-![](/xti4n/xbook-assets/image%20\(66\).png)
+![](/0x636a/xbook-assets/image%20\(66\).png)
 
 4. Create a **config.json** file, use the `touch` command. Then open it with your preferred text editor and insert the following configuration
 
@@ -85,24 +85,24 @@ IMAP Server: [https://www.linuxbabe.com/mail-server/secure-email-server-ubuntu-p
    ```
 7. Get the password of the GoPhish admin portal using the sudo docker logs gpwebsrv
 
-![](/xti4n/xbook-assets/image%20\(67\).png)
+![](/0x636a/xbook-assets/image%20\(67\).png)
 
 8. Access the application by navigating to `http://<IP of your VM>:3333`. Use the credentials obtained from the `sudo docker logs`. You will be prompted to change your password to one of your choosing.
 9. First, make sure your Sending Profile matches the SMTP server settings you set up earlier
 
-![](/xti4n/xbook-assets/image%20\(99\).png)
+![](/0x636a/xbook-assets/image%20\(99\).png)
 
 10. Perform a test email and if your SMTP server is configured correctly it should return a success status.
 
-![](/xti4n/xbook-assets/image%20\(101\).png)
+![](/0x636a/xbook-assets/image%20\(101\).png)
 
 11. You can confirm this by checking the Mozilla Thunderbird Client on the Windows 10 PC
 
-![](/xti4n/xbook-assets/image%20\(103\).png)
+![](/0x636a/xbook-assets/image%20\(103\).png)
 
 12. Go to User and Groups, create the group users who will receive the phishing emails.
 
-![](/xti4n/xbook-assets/image%20\(105\).png)
+![](/0x636a/xbook-assets/image%20\(105\).png)
 
 13. Go to Landing Page and craft the page that a user will see when they clicked the link.
 
@@ -116,17 +116,17 @@ IMAP Server: [https://www.linuxbabe.com/mail-server/secure-email-server-ubuntu-p
 
 &#x20;      **Input Field Name**: Ensure that the input field names are set to `username` and `password`.
 
-![](/xti4n/xbook-assets/image%20\(110\).png)
+![](/0x636a/xbook-assets/image%20\(110\).png)
 
 &#x20;     In my case I created my custom HTML for this demo:
 
-![](/xti4n/xbook-assets/image%20\(111\).png)
+![](/0x636a/xbook-assets/image%20\(111\).png)
 
 9. Go to **Email templates** and craft your phishing email. I used import Email to create my template.
 
-![](/xti4n/xbook-assets/image%20\(113\).png)
+![](/0x636a/xbook-assets/image%20\(113\).png)
 
-![](/xti4n/xbook-assets/image%20\(114\).png)
+![](/0x636a/xbook-assets/image%20\(114\).png)
 
 ```
 Note: Don't forget to set the appropriate variable on the email template so that we don't need to create a template for each user. More information can be found [here](https://docs.getgophish.com/user-guide/documentation/templates)&#x20;
@@ -134,43 +134,43 @@ Note: Don't forget to set the appropriate variable on the email template so that
 
 10\. Go to **Campaigns** and start your phishing campaigns.
 
-![](/xti4n/xbook-assets/image%20\(115\).png)
+![](/0x636a/xbook-assets/image%20\(115\).png)
 
 ### Target's perspective
 
 The phishing email we crafted successfully reached the target's machine.
 
-![](/xti4n/xbook-assets/Test200.png)
+![](/0x636a/xbook-assets/Test200.png)
 
 The original email was sent from **[gpadmin@gpsrv.local](mailto:gpadmin@gpsrv.local)**. However, by utilizing the GoPhish Envelope Sender, it is expertly modified to mimic an authentic Facebook Security Email, minus the image and the badge
 
 **Spoofed Email from the Target User's Mozilla Thunderbird Client**
 
-![](/xti4n/xbook-assets/test300.png)
+![](/0x636a/xbook-assets/test300.png)
 
 **Real sample email from Facebook from GMail:**
 
-![](/xti4n/xbook-assets/image%20\(119\).png)
+![](/0x636a/xbook-assets/image%20\(119\).png)
 
 Upon clicking the **Secure Your Account** link, the user will be directed to a simulated Facebook login page. After entering their credentials, they will be automatically redirected to the destination specified within the Landing Page settings in GoPhish.
 
-![](/xti4n/xbook-assets/image%20\(120\).png)
+![](/0x636a/xbook-assets/image%20\(120\).png)
 
 We go back and check Go Phish and look for the information gathered from the user.
 
 ### Checking Go Phish Campaign
 
-1. Go to Campaign and select the View Results button ![](/xti4n/xbook-assets/image%20\(121\).png)
+1. Go to Campaign and select the View Results button ![](/0x636a/xbook-assets/image%20\(121\).png)
 2. We can check that somebody opened the email, click the malicious URL and submitted data on our fake Facebook website
 
-![](/xti4n/xbook-assets/image%20\(122\).png)
+![](/0x636a/xbook-assets/image%20\(122\).png)
 
 3. Identifying the user who fell for the phishing email.
 
-![](/xti4n/xbook-assets/image%20\(123\).png)
+![](/0x636a/xbook-assets/image%20\(123\).png)
 
 4. Details captured from the user
 
-![](/xti4n/xbook-assets/image%20\(124\).png)
+![](/0x636a/xbook-assets/image%20\(124\).png)
 
 That's it. This my take on the Social Engineering hands on for my Cyber Crime Security Course.

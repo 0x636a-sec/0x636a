@@ -9,31 +9,31 @@ sidebar:
 
 1. Select your language and click continue
 
-![](/xti4n/xbook-assets/image%20\(222\).png)
+![](/0x636a/xbook-assets/image%20\(222\).png)
 
 2. Select **System > Installation Destination** and select the disk to install the server and click **Done**
 
-![](/xti4n/xbook-assets/image%20\(225\).png)
+![](/0x636a/xbook-assets/image%20\(225\).png)
 
-![](/xti4n/xbook-assets/image%20\(223\).png)
+![](/0x636a/xbook-assets/image%20\(223\).png)
 
 3. Select **User Account > User Creation** and create your user make sure that it has administration rights. We will keep the root account disabled.
 
-![](/xti4n/xbook-assets/image%20\(226\).png)
+![](/0x636a/xbook-assets/image%20\(226\).png)
 
-![](/xti4n/xbook-assets/image%20\(224\).png)
+![](/0x636a/xbook-assets/image%20\(224\).png)
 
 4. Select **Software** > **Software Selection,** using this option we will make some changes on the server
 
-![](/xti4n/xbook-assets/image%20\(227\).png)
+![](/0x636a/xbook-assets/image%20\(227\).png)
 
 5. Follow the selection below and click **Done**
 
-![](/xti4n/xbook-assets/image%20\(228\).png)
+![](/0x636a/xbook-assets/image%20\(228\).png)
 
 6. Select **Begin Installation** and wait for the installation to finish.
 
-![](/xti4n/xbook-assets/image%20\(229\).png)
+![](/0x636a/xbook-assets/image%20\(229\).png)
 
 ## Post Installation Setup
 
@@ -48,7 +48,7 @@ sidebar:
 
 1. Check your network interface using `nmcli device show`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(7\).png)
+![](/0x636a/xbook-assets/image%20\(7\).png)
 
 2. Set your IPv4 address
 

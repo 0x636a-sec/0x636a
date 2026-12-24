@@ -11,7 +11,7 @@ XBook is a static Astro + Starlight knowledge base. The active source is **src/c
 
 ## Images and attachments
 
-Original assets remain in `.gitbook/assets/`. Place new images or downloads there and reference them as `/xti4n/xbook-assets/my-image.png` in Markdown. Use descriptive filenames without spaces for new files. The build copies assets into `public/xbook-assets/` and checks that the exported bytes match the originals.
+Original assets remain in `.gitbook/assets/`. Place new images or downloads there and reference them as `/0x636a/xbook-assets/my-image.png` in Markdown. Use descriptive filenames without spaces for new files. The build copies assets into `public/xbook-assets/` and checks that the exported bytes match the originals.
 
 Existing articles retain their prior routes as redirects. When moving or renaming a published page, add its old and new paths to `scripts/legacy-routes.json`.
 
@@ -25,6 +25,6 @@ npm run typecheck
 npm run build
 ```
 
-The development URL is printed by Astro; the site is served at the `/xti4n/` base path. The export is in `dist/`. Merge verified changes into `main` to trigger GitHub Actions and update the existing Pages website.
+The development URL is printed by Astro; the site is served at the `/0x636a/` base path. The export is in `dist/`. Merge verified changes into `main` to trigger GitHub Actions and update the existing Pages website.
 
 The export verifies local links, compatibility redirects, the Pagefind index, and all original asset bytes. Content is public by default; do not put private assessments, secrets, or confidential evidence in this repository.

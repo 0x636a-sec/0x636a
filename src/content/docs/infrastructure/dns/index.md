@@ -15,4 +15,4 @@ A locally managed DNS service provides control over DNS records and configuratio
 
 * 2x Alpine Linux server with 512mb ram, 10GB HDD and 1 vCPU with your preferred **FQDN** (Fully Qualified Domain Name) e.g. **ns1.aidentrix.lan** and **dns.aidentrix.lan**
 
-![](/xti4n/xbook-assets/image%20\(217\).png)
+![](/0x636a/xbook-assets/image%20\(217\).png)

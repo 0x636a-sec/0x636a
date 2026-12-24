@@ -27,7 +27,7 @@ sidebar:
 
    **Result:**
 
-![](/xti4n/xbook-assets/image%20\(4\).png)
+![](/0x636a/xbook-assets/image%20\(4\).png)
 
 3. Configuring the PTR record for our reverse lookup `doas nano /var/bind/aidentrix.lan/db.reverse`&#x20;
 
@@ -37,7 +37,7 @@ sidebar:
 
    **Result:**
 
-![](/xti4n/xbook-assets/image%20\(5\).png)
+![](/0x636a/xbook-assets/image%20\(5\).png)
 
 4. Restart the bind service using `doas rc-service named restart` on both our recursive DNS server and authoritative DNS server
 5. Test the DNS record using the following commands from the mail server
@@ -69,4 +69,4 @@ Authoritative answers can be found from:
 2. Install postfix using this command `sudo dnf install postfix -y`  on our case it should be installed with our installation of CentOS
 3. Check the version of postfix using `postconf mail_version`
 
-![](/xti4n/xbook-assets/image.png)
+![](/0x636a/xbook-assets/image.png)

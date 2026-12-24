@@ -11,7 +11,7 @@ sidebar:
 2. Configure your favorite hypervisor with the following requirements above.
 3. Use the username `root` and hit enter
 
-![](/xti4n/xbook-assets/image%20\(15\).png)
+![](/0x636a/xbook-assets/image%20\(15\).png)
 
 4. Type `setup-alpine` and set the following configuration
    * Select keyboard layout\[none]: \<Enter>
@@ -39,6 +39,6 @@ sidebar:
    * How you would like to use it: sys
    * Warning: Erase above disk(s) and continue?: y
 
-![](/xti4n/xbook-assets/image%20\(14\).png)
+![](/0x636a/xbook-assets/image%20\(14\).png)
 
 The installation is now complete. You can reboot or poweroff the VM

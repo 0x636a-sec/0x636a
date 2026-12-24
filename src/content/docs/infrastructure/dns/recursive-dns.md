@@ -13,15 +13,15 @@ ashIn the vast landscape of the Domain Name System (DNS), recursive DNS servers 
 
    `doas apk update`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(219\).png)
+![](/0x636a/xbook-assets/image%20\(219\).png)
 
 2. Install bind9 using `doas apk add bind`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(220\).png)
+![](/0x636a/xbook-assets/image%20\(220\).png)
 
 3. Confirm that the bind9 is properly by issuing `named -v`&#x20;
 
-![](/xti4n/xbook-assets/image%20\(221\).png)
+![](/0x636a/xbook-assets/image%20\(221\).png)
 
 ## Configuring named.conf
 
